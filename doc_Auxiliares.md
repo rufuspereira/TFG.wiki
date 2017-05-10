@@ -1,0 +1,1 @@
+Este subdirectorio guarda algunos docunentos elaborados a lo largo del proyecto. Entre ellos destacamos Matriz_Confusa.xlsx que tiene diferentes formatos de matrices de confusión.
