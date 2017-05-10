@@ -1,1 +1,0 @@
-Este documento expone la estructura del proyecto
