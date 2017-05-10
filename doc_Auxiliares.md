@@ -1,1 +1,2 @@
-Este subdirectorio guarda algunos docunentos elaborados a lo largo del proyecto. Entre ellos destacamos Matriz_Confusa.xlsx que tiene diferentes formatos de matrices de confusión.
+Este subdirectorio guarda algunos docunentos elaborados a lo largo del proyecto. Entre ellos destacamos Matriz_Confusa.xlsx que tiene diferentes formatos de matrices de confusión.<br>
+<a href="https://github.com/rufuspereira/TFG/blob/master/doc_Auxiliares">Ir a doc_Auxiliares</a></h2>
