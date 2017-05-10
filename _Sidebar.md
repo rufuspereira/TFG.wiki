@@ -1,5 +1,7 @@
 [[home]]
 
-[[Introducción]]
+[[Bibliografía]]
 
-[[Descripción del proyecto]]
+[[Presentación]]
+
+[[doc_Auxiliares]]
