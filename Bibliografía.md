@@ -1,0 +1,1 @@
+Este subdirectorio contiene los artículos citados en la Bibliografía en formato Pdf o las referencias a URL de aquellos recursos que están en Internet. 
